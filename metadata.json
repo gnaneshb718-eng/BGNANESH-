@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Edge",
+  "description": "Ambient RGB edge lighting studio and touch-safe system overlay controller with live preview, custom gradients, and saved presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

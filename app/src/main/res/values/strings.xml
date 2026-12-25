@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Liquid Edge</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_customize">Customize</string>
+    <string name="nav_presets">Presets</string>
+
+    <!-- Service & Notifications -->
+    <string name="edge_channel_name">Edge Lighting</string>
+    <string name="edge_channel_description">Controls the active RGB edge lighting overlay.</string>
+    <string name="edge_notif_title">RGB Edge Lighting</string>
+    <string name="edge_notif_text">Lighting is active</string>
+    <string name="edge_notif_waiting_music">Waiting for selected music apps</string>
+    <string name="edge_notif_playing_app">Glowing for %1$s</string>
+    <string name="edge_notif_stop">Stop</string>
+    <string name="media_listener_label">Liquid Edge Music Detection</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_tagline">Ambient Edge Studio</string>
+    <string name="status_overlay_active">Overlay Active</string>
+    <string name="status_listening_music">Listening for Music</string>
+    <string name="status_playing_now">Playing: %1$s</string>
+    <string name="status_preview_only">Preview Mode</string>
+    <string name="status_off">Standby</string>
+    <string name="toggle_overlay_title">System Overlay</string>
+    <string name="toggle_overlay_on_desc">Drawing over other apps • Touch-safe</string>
+    <string name="toggle_overlay_music_desc">Lights up only when selected music apps play</string>
+    <string name="toggle_overlay_off_desc">Tap to launch glowing screen border</string>
+    <string name="toggle_in_app_preview">In-App Edge Frame</string>
+    <string name="toggle_in_app_preview_desc">Preview glow along this app screen</string>
+    <string name="quick_mode_label">Lighting Style</string>
+    <string name="active_preset_label">Active Theme</string>
+    <string name="custom_preset_name">Custom</string>
+    <string name="perm_overlay_granted">Overlay Ready</string>
+    <string name="perm_overlay_needed">Overlay Needed</string>
+    <string name="perm_notif_granted">Controls Ready</string>
+    <string name="perm_notif_needed">Notif Needed</string>
+    <string name="perm_media_granted">Music Ready</string>
+    <string name="perm_media_needed">Music Access</string>
+    <string name="trigger_summary_music_only">Music Apps Only (%1$d selected)</string>
+    <string name="trigger_summary_always_on">Always On (All Apps)</string>
+    <string name="trigger_summary_action">Manage</string>
+    <string name="preview_clock_sample">10:08</string>
+    <string name="preview_date_sample">LIVE PREVIEW</string>
+    <string name="cd_phone_preview">Live smartphone edge lighting preview</string>
+    <string name="cd_overlay_switch">Toggle system edge lighting overlay</string>
+
+    <!-- Permission Sheet -->
+    <string name="perm_sheet_title">Enable System Overlay</string>
+    <string name="perm_sheet_subtitle">Liquid Edge only draws a decorative, touch-transparent border around your screen edges.</string>
+    <string name="perm_step_overlay_title">Display over other apps</string>
+    <string name="perm_step_overlay_desc">Allows the glowing RGB frame to remain visible across your home screen and apps. Never intercepts taps.</string>
+    <string name="perm_step_media_title">Media playback detection</string>
+    <string name="perm_step_media_desc">Detects when your selected music apps start or pause playing. Never reads message contents.</string>
+    <string name="perm_step_notif_title">Ongoing control notification</string>
+    <string name="perm_step_notif_desc">Shows a quiet notification with a one-tap Stop button while lighting is active.</string>
+    <string name="perm_action_grant">Grant</string>
+    <string name="perm_action_granted">Granted</string>
+    <string name="perm_action_start">Start Edge Lighting</string>
+    <string name="perm_action_later">Stay in Preview</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_title">Music Apps</string>
+    <string name="apps_subtitle">Choose which apps trigger edge lighting</string>
+    <string name="trigger_mode_music">Music Only</string>
+    <string name="trigger_mode_all">Always On</string>
+    <string name="apps_media_access_title">Enable Music Detection</string>
+    <string name="apps_media_access_desc">Grant Notification Access so Liquid Edge detects only active playback from your chosen music apps.</string>
+    <string name="apps_filter_music">Music Apps</string>
+    <string name="apps_filter_all">All Apps</string>
+    <string name="apps_search_hint">Search apps...</string>
+    <string name="apps_select_all">Select All</string>
+    <string name="apps_clear_all">Clear</string>
+    <string name="apps_selected_count">%1$d enabled</string>
+    <string name="apps_badge_playing">Playing</string>
+    <string name="apps_badge_music">Music</string>
+    <string name="apps_badge_custom_color">Custom Glow</string>
+    <string name="apps_empty_title">No matching apps found</string>
+    <string name="apps_empty_music_desc">Switch to All Apps to add any installed app for custom edge lighting.</string>
+    <string name="apps_empty_search_desc">Try a different search term.</string>
+    <string name="apps_loading">Scanning installed apps...</string>
+    <string name="apps_color_dialog_title">%1$s Glow</string>
+    <string name="apps_color_dialog_desc">Pick a signature border color for this app, or follow your Studio theme.</string>
+    <string name="apps_color_use_studio">Use Studio Theme</string>
+    <string name="apps_color_use_brand">Use Brand Color</string>
+    <string name="cd_app_icon">App icon</string>
+    <string name="cd_app_color">Customize app glow color</string>
+    <string name="cd_clear_search">Clear search</string>
+
+    <!-- Customize Screen -->
+    <string name="customize_title">Tune Light</string>
+    <string name="customize_subtitle">Live sync with active overlay</string>
+    <string name="section_effect_mode">Animation Mode</string>
+    <string name="section_palette">Color Palette</string>
+    <string name="section_geometry">Edge Geometry</string>
+    <string name="section_motion">Glow &amp; Motion</string>
+    <string name="slider_thickness">Border Thickness</string>
+    <string name="slider_glow">Glow Halo</string>
+    <string name="slider_corner">Corner Radius</string>
+    <string name="slider_speed">Animation Speed</string>
+    <string name="slider_opacity">Brightness / Opacity</string>
+    <string name="custom_color_start">Start Color</string>
+    <string name="custom_color_end">End Color</string>
+    <string name="reset_defaults">Reset</string>
+    <string name="cd_color_swatch">Select color swatch</string>
+
+    <!-- Effect Modes -->
+    <string name="mode_rainbow">Rainbow</string>
+    <string name="mode_dual_flow">Dual Flow</string>
+    <string name="mode_breathing">Pulse</string>
+    <string name="mode_chase">Chase</string>
+
+    <!-- Presets Screen -->
+    <string name="presets_title">Presets</string>
+    <string name="presets_subtitle">Tap any style to apply instantly</string>
+    <string name="section_curated">Curated Themes</string>
+    <string name="section_saved">Saved Looks</string>
+    <string name="save_current_preset">Save Current</string>
+    <string name="dialog_save_title">Save Lighting Preset</string>
+    <string name="dialog_save_hint">Preset name (e.g., Night Desk)</string>
+    <string name="dialog_save_confirm">Save</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_name_error">Enter a short name for this preset.</string>
+    <string name="empty_saved_title">No saved looks yet</string>
+    <string name="empty_saved_desc">Fine-tune your border in Customize, then tap Save Current to keep it here.</string>
+    <string name="preset_applied_msg">Applied %1$s</string>
+    <string name="preset_saved_msg">Saved %1$s</string>
+    <string name="preset_deleted_msg">Removed %1$s</string>
+    <string name="cd_delete_preset">Delete preset</string>
+    <string name="cd_apply_preset">Apply preset</string>
+</resources>
